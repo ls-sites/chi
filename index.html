@@ -1378,6 +1378,11 @@
   .nc-img .now-tag{max-width:calc(100% - 2rem);white-space:normal;line-height:1.35}
   @media(max-width:1100px){.now-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.now-card.nretreat{grid-column:auto;display:flex;grid-template-columns:none}}
   @media(max-width:760px){.now-grid{grid-template-columns:1fr;max-width:520px;margin-inline:auto}.now-card.tea{grid-template-columns:1fr}.now-card.tea .tea-media{min-height:420px}}
+  /* labels on the class / retreat photos: bottom left */
+  .nc-img .now-tag{top:auto;bottom:1rem;left:1rem}
+  /* soft glows must not touch a section edge (they were clipped into a visible line under the waves) */
+  .gifts.as-v .glow-orb{display:none}
+  #praxis .glow-orb,#wege .glow-orb,.gift .glow-orb,.gifts .glow-orb{top:16%!important;bottom:auto!important;max-width:70vw;max-height:70vw}
   @media(prefers-reduced-motion:reduce){.mnav.open{animation:none}}
 
 </style>
@@ -1427,7 +1432,7 @@
 <main id="top">
   <!-- HERO -->
   <section class="hero">
-    <video class="bg-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+    <video class="bg-video" autoplay muted loop playsinline preload="auto" poster="images/hero-poster.jpg" aria-hidden="true">
       <source src="images/taichi-solo.mp4" type="video/mp4">
     </video>
     <div class="bg-scrim" aria-hidden="true"></div>
@@ -1643,7 +1648,7 @@
           <div class="s-foot">
             <span class="price">1.290&nbsp;€<small class="s-price-note">Gründungspreis 1.090&nbsp;€</small></span>
           </div>
-          <a class="btn btn-light shine s-wide" href="https://cal.com/goldenchi/kennenlernen" target="_blank" rel="noopener">Kennenlerngespräch buchen <span class="arrow">&rarr;</span></a>
+          <a class="btn btn-light shine s-wide" href="https://cal.com/goldenchi/kennenlernen" target="_blank" rel="noopener">Buchen <span class="arrow">&rarr;</span></a>
           <div class="s-links">
             <a href="downloads/Dao-Bodywork-Golden-Chi-DE.pdf" download><svg class="dl-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Broschüre herunterladen</a>
           </div>
