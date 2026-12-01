@@ -1203,7 +1203,7 @@
   .s-card.feat{color:#fff;border-color:rgba(255,250,186,.6);
     background:radial-gradient(90% 60% at 100% 0%,rgba(255,250,186,.22),transparent 60%),linear-gradient(160deg,#7E79D6 0%,#5752B5 55%,#4A45A6 100%);
     box-shadow:0 44px 80px -44px rgba(46,42,120,.9),0 0 70px -20px rgba(126,121,214,.8)}
-  .s-card.feat h3{color:#fff}
+  .s-card.feat h3,#wege .s-card.feat h3{color:#fff}
   .s-card.feat .s-no,.s-card.feat .meta{color:var(--butter)}
   .s-card.feat p.desc,.s-card.feat .s-more p,.s-card.feat .s-more li{color:var(--on-dark-2)}
   .s-card.feat .s-more{border-top-color:rgba(255,250,186,.35)}
@@ -1421,6 +1421,11 @@
   .nc-img .now-tag{max-width:calc(100% - 2rem);white-space:normal;line-height:1.35}
   @media(max-width:1100px){.now-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.now-card.nretreat{grid-column:auto;display:flex;grid-template-columns:none}}
   @media(max-width:760px){.now-grid{grid-template-columns:1fr;max-width:520px;margin-inline:auto}.now-card.tea{grid-template-columns:1fr}.now-card.tea .tea-media{min-height:420px}}
+  /* labels on the class / retreat photos: bottom left */
+  .nc-img .now-tag{top:auto;bottom:1rem;left:1rem}
+  /* soft glows must not touch a section edge (they were clipped into a visible line under the waves) */
+  .gifts.as-v .glow-orb{display:none}
+  #praxis .glow-orb,#wege .glow-orb,.gift .glow-orb,.gifts .glow-orb{top:16%!important;bottom:auto!important;max-width:70vw;max-height:70vw}
   @media(prefers-reduced-motion:reduce){.mnav.open{animation:none}}
 
 </style>
