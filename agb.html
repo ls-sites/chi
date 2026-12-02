@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<meta name="supported-color-schemes" content="dark">
+<meta name="robots" content="noindex">
+<title>AGB · Golden Chi mit Lisa Lee</title>
+<link rel="alternate" hreflang="de" href="agb.html">
+<link rel="alternate" hreflang="en" href="terms.html">
+<style>
+  @font-face{font-family:'Spectral';font-style:normal;font-weight:300;font-display:swap;src:url('fonts/spectral-latin-300-normal.woff2') format('woff2')}
+  @font-face{font-family:'Spectral';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/spectral-latin-400-normal.woff2') format('woff2')}
+  @font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/hanken-grotesk-latin-400-normal.woff2') format('woff2')}
+  @font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/hanken-grotesk-latin-500-normal.woff2') format('woff2')}
+  @font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/hanken-grotesk-latin-600-normal.woff2') format('woff2')}
+  :root{
+    color-scheme: dark only;
+    --mist:#1B0C3A; --mist-2:#2A1458; --ink:#FBF7E8; --ink-soft:rgba(251,247,232,.74); --ink-faint:rgba(251,247,232,.5);
+    --jade:#F9EFC3; --dawn:#E8D894; --line:rgba(251,247,232,.12);
+  }
+  *{box-sizing:border-box}
+  html{background:var(--mist)}
+  body{margin:0;background:var(--mist);color:var(--ink);font-family:"Hanken Grotesk",system-ui,sans-serif;
+    font-size:1.04rem;line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:780px;margin-inline:auto;padding-inline:clamp(1.25rem,5vw,2.5rem)}
+  a{color:var(--jade)}
+  a:hover{color:#FBF6E0}
+  html{background:#14092B}
+  .brand .glyph{filter:drop-shadow(0 0 5px rgba(248,234,168,.6))}
+  .note{border-color:rgba(157,110,255,.35)!important;border-left-color:var(--dawn)!important}
+
+  header.bar{border-bottom:1px solid var(--line);background:var(--mist)}
+  .bar .wrap{max-width:1140px;display:flex;align-items:center;justify-content:space-between;padding-block:1rem}
+  .brand{display:flex;align-items:center;gap:.7rem;font-family:"Spectral",serif;font-size:1.12rem;text-decoration:none;color:var(--jade)}
+  .brand .glyph{width:22px;height:22px;flex:none}
+  .brand .glyph circle{fill:none;stroke:var(--dawn);stroke-width:2.4}
+  .back{font-size:.92rem;color:var(--ink-soft);text-decoration:none}
+  .back:hover{color:var(--ink)}
+
+  main{padding-block:clamp(2.5rem,6vw,4.5rem)}
+  h1{font-family:"Spectral",serif;font-weight:300;font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.01em;margin:0 0 .4rem}
+  h2{font-family:"Spectral",serif;font-weight:300;font-size:clamp(1.4rem,2.6vw,1.9rem);margin:2.8rem 0 .8rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+  h3{font-family:"Hanken Grotesk",sans-serif;font-weight:600;font-size:1rem;letter-spacing:.01em;margin:1.6rem 0 .3rem}
+  p{margin:.6rem 0}
+  .eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--jade);margin:0 0 1.4rem}
+  .muted{color:var(--ink-soft)}
+  .addr{font-style:normal;line-height:1.8}
+  .note{background:var(--mist-2);border:1px solid var(--line);border-left:3px solid var(--dawn);border-radius:10px;
+    padding:1rem 1.2rem;margin:1.5rem 0;font-size:.95rem;color:var(--ink-soft)}
+  ul{padding-left:1.2rem;display:grid;gap:.35rem;margin:.6rem 0}
+  .toc{display:flex;gap:1.5rem;flex-wrap:wrap;font-size:.95rem;margin:1.4rem 0 0}
+
+  footer{border-top:1px solid var(--line);padding-block:2rem;font-size:.85rem;color:var(--ink-faint)}
+  footer .wrap{max-width:1140px;display:flex;gap:1rem 1.5rem;flex-wrap:wrap;justify-content:space-between}
+  footer a{color:var(--ink-soft);text-decoration:none}
+  .bar-right{display:flex;align-items:center;gap:1.4rem}
+  .lang{font-size:.8rem;font-weight:600;letter-spacing:.03em}
+  .lang a{text-decoration:none;color:var(--ink-faint)}
+  .lang a.is-current,.lang a:hover{color:var(--jade)}
+  .lang .sep{color:var(--ink-faint);opacity:.5;margin:0 .35rem}
+  :focus-visible{outline:2px solid var(--jade);outline-offset:3px;border-radius:4px}
+</style>
+<style>
+  /* ---- violet & butter: glowing violet light in the dark sections ---- */
+  .hero .bg-scrim{background:
+      linear-gradient(180deg,rgba(20,9,43,.6) 0%,rgba(20,9,43,.32) 38%,rgba(20,9,43,.9) 100%),
+      radial-gradient(70% 60% at 12% 95%,rgba(248,230,160,.14),transparent 70%),
+      radial-gradient(60% 55% at 90% 10%,rgba(127,61,255,.5),transparent 70%)}
+  .recog{background:radial-gradient(70% 60% at 85% 30%,rgba(127,61,255,.34),transparent 70%),linear-gradient(180deg,#14092B 0%,#22104A 100%)}
+  #kurse,.faq,#videos,.formats{background:linear-gradient(115deg,transparent 28%,rgba(127,61,255,.26) 46%,rgba(249,239,195,.06) 56%,transparent 72%),#1B0C3A}
+  .about{background:radial-gradient(60% 70% at 22% 50%,rgba(248,230,160,.1),transparent 70%),radial-gradient(60% 60% at 90% 80%,rgba(127,61,255,.36),transparent 70%),#1B0C3A}
+  .final{background:radial-gradient(60% 80% at 50% 10%,rgba(248,230,160,.14),transparent 68%),radial-gradient(80% 70% at 50% 110%,rgba(127,61,255,.45),transparent 70%),#14092B}
+  .corp,.haltung{background:radial-gradient(60% 70% at 90% 30%,rgba(127,61,255,.3),transparent 70%),#14092B}
+  .card-online,.card-course{background:radial-gradient(80% 70% at 100% 0%,rgba(248,230,160,.18),transparent 60%),linear-gradient(150deg,#5A2BD0 0%,#14092B 100%)}
+  .g-card.featured,.offer-card,.f-card{background:radial-gradient(90% 80% at 100% 0%,rgba(248,230,160,.14),transparent 60%),linear-gradient(160deg,#5A2BD0 0%,#1B0C3A 100%)}
+  /* buttons on the light (butter) sections: violet instead of pale butter */
+  .session .btn-ghost,.gift-card .btn-primary{background:linear-gradient(180deg,#9466FF 0%,#7F3DFF 55%,#6A2EE8 100%);background-clip:padding-box;border:1px solid #5B23D6;color:#FFFDF2;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 24px -10px rgba(91,35,214,.6)}
+  .session .btn-ghost:hover,.gift-card .btn-primary:hover,.g-card .btn-ghost:hover,.light .btn-ghost:hover,#ich .btn-ghost:hover{
+    background:linear-gradient(180deg,#A07AFF 0%,#8A4DFF 55%,#7436F0 100%);background-clip:padding-box;border-color:#5B23D6;color:#FFFDF2;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 14px 30px -10px rgba(91,35,214,.7)}
+  .practice .glyph-zh{background:linear-gradient(135deg,#7A52D8 0%,#4A22AE 100%);-webkit-background-clip:text;background-clip:text;opacity:.5}
+  .eb-badge{background:#7F3DFF;border-color:#5B23D6;color:#FBF6E0;box-shadow:0 10px 24px -12px rgba(91,35,214,.6)}
+  .eb-badge span{background:#F9EFC3;opacity:1}
+  .gifts h2 em,.gift h2 em,.light-sec h2 em{background:linear-gradient(100deg,#5A2BC4 0%,#3E1C96 50%,#5A2BC4 100%);-webkit-background-clip:text;background-clip:text}
+</style>
+<style id="flow-layer">
+  /* =====================================================================
+     VIOLET FLOW  (2026-11-19)
+     Palette from the reference: periwinkle #7E79D6 · violet #5752B5 · butter #FFFABA · white
+     Adds: living colour fields, flowing wave edges, a moving ribbon,
+     flowing text gradients, livelier cards and buttons.
+     ===================================================================== */
+  :root{
+    --night:#4A45A6; --plum-black:#5752B5; --aubergine:#4A45A6; --plum:#7E79D6; --mauve:#A9A5EE;
+    --peri:#7E79D6; --violet:#5752B5; --violet-deep:#403C9C; --violet-ink:#2E2A78;
+    --butter:#FFFABA; --butter-deep:#F6EC8E; --butter-pale:#FFFDE8;
+    --beige:#FFFEF2; --beige-2:#FFFDE8; --linen:#FFFDE8; --cream:#FFFDE8; --cream-2:#FFFEF6; --pearl:#FFFFFF; --blush:#FFFABA;
+    --sand:#FFFABA; --gold:#FFFABA; --gold-light:#FFFABA; --gold-pale:#FFFEE6; --gold-ink:#4A45A6; --gold-deep:#4A45A6;
+    --on-dark:#FFFFFF; --on-dark-2:rgba(255,255,255,.86); --on-dark-3:rgba(255,255,255,.68);
+    --ink:#26235E; --ink-soft:#4B4787; --ink-faint:#7D79B0;
+    --line-dark:rgba(255,255,255,.2); --line-gold:rgba(255,250,186,.42); --line-light:rgba(87,82,181,.16);
+    --gold-grad:linear-gradient(180deg,#FFFEE6 0%,#FFFABA 50%,#F6EC8E 100%);
+    --gold-grad-hover:linear-gradient(180deg,#FFFFF2 0%,#FFFCCB 50%,#F9F0A0 100%);
+    --gold-text:linear-gradient(100deg,#FFFABA 0%,#FFFFFF 25%,#D8D5FF 50%,#FFFABA 75%,#FFFFFF 100%);
+    --btn-edge:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -1px 0 rgba(200,185,80,.3);
+    --glow:var(--btn-edge),0 10px 26px -10px rgba(255,246,150,.75),0 0 40px -12px rgba(255,250,186,.6);
+    --glow-light:var(--btn-edge),0 10px 22px -10px rgba(64,60,156,.5);
+    --wave:clamp(38px,5vw,76px);
+  }
+  html{background:var(--violet-deep)}
+  body{background:var(--violet);overflow-x:clip}
+  main{overflow-x:clip}
+  ::selection{background:rgba(126,121,214,.45)}
+  section{isolation:isolate}
+
+  /* ---------- HEADER: periwinkle bar ---------- */
+  header.bar,header.bar.scrolled{background:rgba(126,121,214,.94);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid rgba(255,255,255,.28)}
+  header.bar.scrolled{box-shadow:0 14px 40px -24px rgba(46,42,120,.7)}
+  .brand .glyph circle{stroke:var(--butter)}
+  .brand .glyph{filter:drop-shadow(0 0 6px rgba(255,250,186,.8));animation:glyphSpin 18s linear infinite}
+  @keyframes glyphSpin{to{transform:rotate(360deg)}}
+  nav.links a:not(.btn){opacity:.92}
+  nav.links>a:not(.btn){position:relative}
+  nav.links>a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1.5px;border-radius:2px;background:var(--butter);transform:scaleX(0);transform-origin:right;transition:transform .55s var(--ease)}
+  nav.links>a:not(.btn):hover::after{transform:scaleX(1);transform-origin:left}
+  nav.links a:not(.btn):hover{color:#fff;opacity:1}
+  .lang-switch a.is-current{color:var(--butter)}
+
+  /* ---------- BUTTONS ---------- */
+  .btn-primary,.btn-light{color:var(--violet-ink);border-color:#EADB6C}
+  .btn-primary:hover,.btn-light:hover{box-shadow:var(--btn-edge),0 14px 30px -10px rgba(255,246,150,.85),0 0 54px -10px rgba(255,250,186,.7);transform:translateY(-2px)}
+  .btn-ghost,.btn-line-light{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.7)}
+  .btn-ghost:hover,.btn-line-light:hover{background:var(--butter);color:var(--violet-ink);border-color:var(--butter);box-shadow:0 0 40px -10px rgba(255,250,186,.7)}
+  .shine::after{animation:sheen 5s ease-in-out 1.5s infinite}
+  /* buttons on butter sections: violet */
+  .light .btn-ghost,.g-card .btn-ghost,#praxis .btn-ghost,.gift .btn-ghost,.gifts .btn-ghost,.light-sec .btn-ghost,.only-points .btn-ghost,html:has(#videos) #ich .btn-ghost,#stimmen:not(.stimmen) .btn-ghost{color:var(--violet);border-color:rgba(87,82,181,.6);background:transparent}
+  .session .btn-ghost,.gift-card .btn-primary,.light-sec .btn-primary,html:has(#videos) #ich .btn-primary{
+    background:linear-gradient(120deg,#5752B5 0%,#7E79D6 45%,#5752B5 90%);background-size:220% 100%;background-clip:padding-box;border:1px solid #4A45A6;color:#FFFEF2;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 26px -12px rgba(64,60,156,.65);animation:violetFlow 6s ease-in-out infinite alternate}
+  @keyframes violetFlow{to{background-position:100% 0}}
+  .session .btn-ghost:hover,.gift-card .btn-primary:hover,.light-sec .btn-primary:hover,.g-card .btn-ghost:hover,.light .btn-ghost:hover,#praxis .btn-ghost:hover,.gift .btn-ghost:hover,.gifts .btn-ghost:hover,.light-sec .btn-ghost:hover,html:has(#videos) #ich .btn-ghost:hover,html:has(#videos) #ich .btn-primary:hover,#stimmen:not(.stimmen) .btn-ghost:hover{
+    background:linear-gradient(120deg,#6A65C9 0%,#8E89E6 50%,#6A65C9 100%);background-clip:padding-box;border-color:#4A45A6;color:#fff;transform:translateY(-2px);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 16px 32px -12px rgba(64,60,156,.75)}
+
+  /* ---------- FLOWING TEXT ---------- */
+  .gold-text,h1 em,.final h2 em,.stimmen-title,.turn .l2{background:var(--gold-text);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;animation:goldflow 9s ease-in-out infinite alternate}
+  .hero h1 em{filter:drop-shadow(0 0 26px rgba(255,250,186,.45))}
+  .gifts h2 em,.gift h2 em,.light-sec h2 em,#praxis h2 em,#wege h2 em,html:has(#videos) #ich h2 em,#stimmen:not(.stimmen) h2 em{
+    background:linear-gradient(100deg,#5752B5 0%,#7E79D6 35%,#4A45A6 65%,#7E79D6 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:goldflow 9s ease-in-out infinite alternate}
+  .kicker{color:var(--butter)}
+  #praxis .kicker,.gift .kicker,#wege .kicker,.gifts .kicker,.coming .kicker:not(.card-dark .kicker),.light-sec .kicker,.only-points .kicker,html:has(#videos) #ich .kicker,#stimmen:not(.stimmen) .kicker{color:var(--violet)}
+
+  /* ---------- HERO: violet duotone + drifting 氣 ---------- */
+  .hero{background:var(--violet)}
+  .hero .bg-video{filter:grayscale(1) contrast(1.08) brightness(1.08)}
+  .hero .bg-scrim{background:
+      radial-gradient(55% 60% at 88% 12%,rgba(126,121,214,.85),transparent 70%),
+      radial-gradient(60% 55% at 8% 96%,rgba(255,250,186,.22),transparent 70%),
+      linear-gradient(180deg,rgba(87,82,181,.66) 0%,rgba(87,82,181,.44) 40%,rgba(87,82,181,.96) 100%)}
+  .hero::after{content:"氣";position:absolute;z-index:1;left:-6vw;top:2vh;pointer-events:none;
+    font-family:"Songti SC","STSong","Noto Serif CJK SC","Noto Serif SC","Source Han Serif SC","SimSun",serif;font-weight:400;
+    font-size:min(96vh,78vw);line-height:1;color:rgba(255,255,255,.075);animation:qiDrift 26s ease-in-out infinite alternate}
+  @keyframes qiDrift{0%{transform:translate3d(0,0,0) rotate(-2deg)}50%{transform:translate3d(2vw,-1.5vh,0) rotate(1deg) scale(1.03)}100%{transform:translate3d(-1vw,2vh,0) rotate(-1deg) scale(.99)}}
+  .hero .lead{color:var(--on-dark-2)}
+  .hero-note{border-left-color:var(--butter);color:var(--on-dark-2)}
+  .scroll-cue{display:none}
+  .eb-pill{color:#fff;background:rgba(255,250,186,.14);border-color:rgba(255,250,186,.6);box-shadow:0 0 34px -10px rgba(255,250,186,.6)}
+  .eb-pill:hover{background:rgba(255,250,186,.24);border-color:var(--butter)}
+  .eb-pill>span:first-child{background:var(--butter);box-shadow:0 0 12px 3px rgba(255,250,186,.9)}
+  .fhero{background:radial-gradient(60% 60% at 85% 20%,rgba(126,121,214,.85),transparent 70%),radial-gradient(50% 50% at 10% 90%,rgba(255,250,186,.18),transparent 70%),linear-gradient(170deg,#5752B5 0%,#4F4AAE 100%)}
+
+  /* ---------- MOVING RIBBON (under the hero) ---------- */
+  .flow-ribbon{position:relative;z-index:5;width:112%;margin:-1.7rem 0 -1.7rem -6%;transform:rotate(-1.8deg);overflow:hidden;
+    background:linear-gradient(90deg,#FFFABA 0%,#FFFDE8 50%,#FFFABA 100%);color:var(--violet);padding:.9rem 0;
+    border-block:1px solid rgba(255,255,255,.75);box-shadow:0 22px 46px -22px rgba(46,42,120,.75)}
+  .flow-ribbon .track{display:flex;align-items:center;width:max-content;animation:ribbon 42s linear infinite}
+  .flow-ribbon span{font-family:"Spectral",Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(1.15rem,2.1vw,1.65rem);white-space:nowrap;padding-inline:1.3rem}
+  .flow-ribbon b{flex:none;width:.55rem;height:.55rem;border-radius:50%;border:1.5px solid var(--peri)}
+  .flow-ribbon:hover .track{animation-play-state:paused}
+  @keyframes ribbon{to{transform:translateX(-50%)}}
+
+  /* ---------- LIVING COLOUR FIELDS ---------- */
+  /* dark (violet) sections: solid violet edges, moving periwinkle light inside */
+  .recog,#kurse,.about,.corp,.faq,#videos,.haltung,.formats{background:var(--violet)}
+  .final{background:radial-gradient(55% 55% at 50% 45%,rgba(255,250,186,.14),transparent 70%),linear-gradient(180deg,#5752B5 0%,#4A45A6 100%)}
+  .recog::before,#kurse::before,.about::before,.corp::before,.faq::before,.final::before,#videos::before,.haltung::before,.formats::before{
+    content:"";position:absolute;inset:12% -12%;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(34% 40% at 18% 38%,rgba(126,121,214,.95),transparent 70%),
+      radial-gradient(30% 36% at 84% 60%,rgba(146,140,232,.8),transparent 70%),
+      radial-gradient(20% 24% at 58% 22%,rgba(255,250,186,.16),transparent 70%),
+      radial-gradient(26% 30% at 40% 82%,rgba(70,65,165,.7),transparent 70%);
+    animation:fieldA 30s ease-in-out infinite alternate;will-change:transform}
+  #kurse::before,.corp::before,.haltung::before{animation-name:fieldB;animation-duration:34s}
+  .about::before,.faq::before{animation-direction:alternate-reverse;animation-duration:38s}
+  @keyframes fieldA{0%{transform:translate3d(-5%,1%,0) rotate(-3deg) scale(1)}50%{transform:translate3d(3%,-3%,0) rotate(3deg) scale(1.08)}100%{transform:translate3d(6%,2%,0) rotate(-2deg) scale(1.02)}}
+  @keyframes fieldB{0%{transform:translate3d(6%,-2%,0) rotate(4deg) scale(1.06) scaleX(-1)}50%{transform:translate3d(-2%,3%,0) rotate(-2deg) scale(1) scaleX(-1)}100%{transform:translate3d(-6%,-1%,0) rotate(2deg) scale(1.1) scaleX(-1)}}
+  .glow-orb{background:radial-gradient(circle,rgba(255,250,186,.2) 0%,rgba(255,250,186,.06) 40%,transparent 70%);animation-duration:16s}
+
+  /* butter sections: warm butter with drifting periwinkle mist */
+  #praxis,.gift,#wege,.gifts,.coming,.light-sec,.light-sec.alt,.only-points,#stimmen:not(.stimmen),html:has(#videos) #ich{
+    background:linear-gradient(180deg,var(--butter-pale) 0%,var(--butter) 100%);--line-gold:rgba(87,82,181,.24)}
+  #praxis::before,.gift::before,#wege::before,.gifts::before,.coming::before,.light-sec::before,.only-points::before,#stimmen:not(.stimmen)::before,html:has(#videos) #ich::before{
+    content:"";position:absolute;inset:14% -10%;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(30% 36% at 86% 30%,rgba(126,121,214,.26),transparent 70%),
+      radial-gradient(26% 32% at 12% 70%,rgba(126,121,214,.18),transparent 70%),
+      radial-gradient(34% 40% at 50% 55%,rgba(255,255,255,.55),transparent 70%);
+    animation:fieldA 32s ease-in-out infinite alternate-reverse;will-change:transform}
+  #praxis .glow-orb,.gift .glow-orb,#wege .glow-orb,.gifts .glow-orb{background:radial-gradient(circle,rgba(255,255,255,.8) 0%,rgba(255,253,232,.3) 40%,transparent 70%)}
+
+  /* ---------- FLOWING WAVE EDGES between violet and butter ---------- */
+  :is(.recog,#kurse,.stimmen,.about,.corp,.faq,#videos,.haltung,.formats):has(+ :is(#praxis,.gift,#wege,.gifts,.coming,.light-sec,.only-points,#stimmen:not(.stimmen),#ich))::after,
+  .hero:has(+ :is(.light-sec,.only-points,#praxis))::before,
+  :is(#praxis,.gift,#wege,.gifts,.coming,.light-sec,.only-points,#stimmen:not(.stimmen)):has(+ :is(#kurse,.stimmen,.about,.corp,.faq,.final,#videos,.haltung,.formats))::after,
+  html:has(#videos) #ich::after{
+    content:"";position:absolute;left:0;right:0;bottom:-1px;height:var(--wave);z-index:3;pointer-events:none;
+    background-repeat:repeat-x;background-size:1440px 100%,960px 100%;background-position:0 100%,0 100%;
+    animation:waveflow 44s linear infinite}
+  /* violet -> butter */
+  :is(.recog,#kurse,.stimmen,.about,.corp,.faq,#videos,.haltung,.formats):has(+ :is(#praxis,.gift,#wege,.gifts,.coming,.light-sec,.only-points,#stimmen:not(.stimmen),#ich))::after,
+  .hero:has(+ :is(.light-sec,.only-points,#praxis))::before{
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath fill='%23FFFDE8' d='M0 50C240 20 480 20 720 50S1200 80 1440 50V80H0Z'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 80' preserveAspectRatio='none'%3E%3Cpath fill='%237E79D6' d='M0 30C160 0 320 0 480 30S800 60 960 30V80H0Z'/%3E%3C/svg%3E")}
+  /* butter -> violet */
+  :is(#praxis,.gift,#wege,.gifts,.coming,.light-sec,.only-points,#stimmen:not(.stimmen)):has(+ :is(#kurse,.stimmen,.about,.corp,.faq,.final,#videos,.haltung,.formats))::after,
+  html:has(#videos) #ich::after{
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath fill='%235752B5' d='M0 50C240 20 480 20 720 50S1200 80 1440 50V80H0Z'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 80' preserveAspectRatio='none'%3E%3Cpath fill='%237E79D6' d='M0 30C160 0 320 0 480 30S800 60 960 30V80H0Z'/%3E%3C/svg%3E")}
+  @keyframes waveflow{to{background-position:-1440px 100%,960px 100%}}
+
+  /* ---------- RECOGNITION ---------- */
+  .points-row p{border-top-color:rgba(255,250,186,.5)}
+  .points-row p::before{color:var(--butter);text-shadow:0 0 16px rgba(255,250,186,.6)}
+  .points-row.seq p{background:linear-gradient(90deg,var(--butter),rgba(255,255,255,.25)) top left/0% 2px no-repeat}
+  .points-row.seq.in p{background-size:100% 2px}
+  .enso::before{background:radial-gradient(circle,rgba(255,250,186,.3),transparent 62%)}
+  .enso svg{filter:drop-shadow(0 0 8px rgba(255,250,186,.75))}
+  .enso .ring{stroke:var(--butter)}
+  .qi .dot{background:#fff;box-shadow:0 0 12px 4px rgba(255,250,186,.95),0 0 30px 8px rgba(255,250,186,.6)}
+
+  /* ---------- PRACTICE CARDS ---------- */
+  .practice{background:linear-gradient(180deg,#FFFFFF 0%,#FFFEF6 100%);border-color:rgba(126,121,214,.4);
+    box-shadow:0 34px 60px -42px rgba(64,60,156,.55),inset 0 1px 0 #fff}
+  .practice:hover,.practice.reveal.in:hover{transform:translateY(-10px) rotate(-.6deg);box-shadow:0 44px 70px -38px rgba(64,60,156,.6),0 0 60px -16px rgba(126,121,214,.55),inset 0 1px 0 #fff}
+  .practice:nth-child(2):hover,.practice.reveal.in:nth-child(2):hover{transform:translateY(-10px) rotate(.6deg)}
+  .recog h2 em,#kurse h2 em,.about h2 em,.corp h2 em,.faq h2 em,.haltung h2 em,#videos h2 em,.formats h2 em{color:var(--butter);-webkit-text-fill-color:var(--butter)}
+  .practice::after{background:linear-gradient(105deg,transparent 30%,rgba(255,250,186,.85) 50%,transparent 70%)}
+  .practice .glyph-zh{background:linear-gradient(120deg,#5752B5 0%,#7E79D6 50%,#5752B5 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;opacity:.7}
+  .practice .zh{color:var(--peri)}
+
+  /* ---------- COURSES ---------- */
+  .course .arch{background:var(--violet-deep);box-shadow:0 0 0 1px rgba(255,250,186,.5),0 40px 80px -46px rgba(30,26,90,.9),0 0 70px -20px rgba(126,121,214,.8)}
+  .course .arch::after{border-color:rgba(255,250,186,.7)}
+  .course img{filter:saturate(1.05)}
+  .course .o-tag{color:var(--butter)}
+  .course h3{color:var(--butter)}
+  .course .when{color:#fff}
+
+  /* ---------- VOICES: butter cards on violet (as in the reference) ---------- */
+  .stimmen{background:var(--violet);border-block:0}
+  .stimmen .bg-video{filter:grayscale(1) brightness(1.1)}
+  .stimmen .bg-scrim{background:radial-gradient(55% 50% at 50% 45%,rgba(126,121,214,.55),transparent 70%),
+    linear-gradient(180deg,#5752B5 0%,rgba(87,82,181,.86) 16%,rgba(87,82,181,.86) 84%,#5752B5 100%)}
+  .slide{background:linear-gradient(180deg,#FFFCD2 0%,#FFFABA 100%);border-radius:44px 44px 44px 14px;
+    box-shadow:0 0 0 1px rgba(255,255,255,.6),0 44px 90px -46px rgba(30,26,90,.9),0 0 90px -30px rgba(255,250,186,.55)}
+  .slide::before{background:none;-webkit-text-fill-color:var(--peri);color:var(--peri);font-style:italic}
+  .slide cite{color:var(--violet)}
+  .slide ul li::marker{color:var(--peri)}
+  .s-prev,.s-next{border-color:rgba(255,250,186,.6);color:var(--butter)}
+  .s-prev:hover,.s-next:hover{background:var(--butter);color:var(--violet);border-color:var(--butter);box-shadow:0 0 30px -6px rgba(255,250,186,.8)}
+  .dot{background:rgba(255,255,255,.35)}
+  .dot.is-active{background:var(--butter);box-shadow:0 0 12px rgba(255,250,186,.9)}
+
+  /* ---------- SESSIONS ---------- */
+  .sessions{background:linear-gradient(180deg,#FFFFFF 0%,#FFFEF6 100%);border-color:rgba(126,121,214,.4);box-shadow:0 44px 80px -56px rgba(64,60,156,.6),inset 0 1px 0 #fff}
+  .session{transition:background .6s var(--ease),padding .6s var(--ease)}
+  .session .meta{color:var(--peri)}
+
+  /* ---------- ABOUT ---------- */
+  .portrait-frame::before{border-color:rgba(255,250,186,.65);box-shadow:0 0 40px -10px rgba(255,250,186,.55);animation:frameFloat 9s ease-in-out infinite alternate}
+  @keyframes frameFloat{to{transform:translate(8px,-8px)}}
+  .portrait{box-shadow:0 40px 80px -40px rgba(30,26,90,.9),0 0 90px -24px rgba(126,121,214,.9)}
+  .about-lead{color:#fff}
+  .about-points li::before{background:var(--butter);box-shadow:0 0 10px rgba(255,250,186,.9)}
+  .pull{color:var(--butter);border-left-color:var(--butter)}
+  .story-toggle,.js .story-toggle{color:var(--butter);border-bottom-color:rgba(255,250,186,.5)}
+  .story-toggle:hover{color:#fff;border-color:#fff}
+
+  /* ---------- VOUCHERS ---------- */
+  .g-card,.gift-card{background:linear-gradient(180deg,#FFFFFF 0%,#FFFEF6 100%);border-color:rgba(126,121,214,.4);box-shadow:0 44px 80px -60px rgba(64,60,156,.6),inset 0 1px 0 #fff}
+  .g-card:hover{transform:translateY(-8px);box-shadow:0 44px 80px -48px rgba(64,60,156,.65),0 0 60px -18px rgba(126,121,214,.55)}
+  .g-card.featured,.offer-card,.f-card{background:radial-gradient(90% 70% at 100% 0%,rgba(255,250,186,.24),transparent 60%),linear-gradient(160deg,#7E79D6 0%,#5752B5 55%,#4A45A6 100%);
+    border-color:rgba(255,250,186,.6);box-shadow:0 44px 80px -44px rgba(46,42,120,.9),0 0 70px -20px rgba(126,121,214,.8)}
+  .g-card.featured:hover{transform:translateY(-10px) scale(1.01)}
+  .g-tag,.g-eb small,.g-steps-title,.gift-card label,.gift-note a{color:var(--violet)}
+  .g-tag,.g-steps li span{border-color:rgba(87,82,181,.45)}
+  .g-steps li span{color:var(--violet);background:rgba(255,255,255,.6)}
+  .g-card.featured .g-tag{color:var(--butter);border-color:rgba(255,250,186,.6)}
+  .eb-badge{background:var(--violet);border-color:#4A45A6;color:var(--butter)}
+  .eb-badge span{background:var(--butter)}
+  .g-flag{color:var(--violet-ink)}
+  .gift-thumb{background:url('images/video-thumb.jpg') center/cover no-repeat,radial-gradient(80% 90% at 70% 20%,rgba(255,250,186,.45),transparent 60%),linear-gradient(150deg,#7E79D6,#5752B5);
+    box-shadow:0 0 0 1px rgba(126,121,214,.5),0 24px 50px -30px rgba(64,60,156,.7)}
+  .gift-card input[type=email]{border-color:rgba(87,82,181,.4)}
+  .gift-card input[type=email]:focus{border-color:var(--violet);box-shadow:0 0 0 4px rgba(126,121,214,.25)}
+
+  /* ---------- COMPANY / CHIPS ---------- */
+  .corp-chips li{color:#fff;border-color:rgba(255,250,186,.45);background:rgba(255,255,255,.06);transition:background .5s var(--ease),color .5s var(--ease),transform .5s var(--ease)}
+  .corp-chips li:hover{background:var(--butter);color:var(--violet);transform:translateY(-3px)}
+
+  /* ---------- WAITLIST CARDS ---------- */
+  .card-dark{box-shadow:0 0 0 1px rgba(255,255,255,.25),0 40px 80px -46px rgba(46,42,120,.85);transition:transform .8s var(--ease),box-shadow .8s var(--ease)}
+  .card-dark:hover{transform:translateY(-8px)}
+  .card-online,.card-course{background:radial-gradient(80% 70% at 100% 0%,rgba(255,250,186,.24),transparent 60%),linear-gradient(150deg,#7E79D6 0%,#5752B5 60%,#4A45A6 100%)}
+  .card-dark h2{color:#fff}
+  .card-online .ring-deco,.card-course .ring-deco{border-color:rgba(255,250,186,.6);animation:ringPulse 8s ease-in-out infinite}
+  @keyframes ringPulse{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.12);opacity:1}}
+  .card-retreat .bg-scrim{background:linear-gradient(180deg,rgba(87,82,181,.5) 0%,rgba(74,69,166,.94) 100%),radial-gradient(70% 50% at 10% 100%,rgba(255,250,186,.22),transparent 70%)}
+  .card-retreat .bg-video{filter:grayscale(1) brightness(1.1)}
+
+  /* ---------- FAQ ---------- */
+  summary .q{color:#fff}
+  summary:hover .q,details[open] summary .q{color:var(--butter)}
+  summary .pm::before,summary .pm::after{background:var(--butter);box-shadow:0 0 8px rgba(255,250,186,.8)}
+  details{transition:padding .5s var(--ease)}
+  details:hover{padding-left:.4rem}
+
+  /* ---------- FINAL + FOOTER ---------- */
+  .final{border-top:0}
+  .final-alt a{color:var(--butter);border-bottom-color:rgba(255,250,186,.45)}
+  footer{background:var(--violet-deep);color:var(--on-dark-3);border-top:1px solid rgba(255,255,255,.14)}
+  footer a{color:var(--on-dark-2)}
+  footer a:hover{color:var(--butter)}
+  .legal-strip{background:#3A3692;border-top-color:rgba(255,255,255,.12)}
+  .legal-strip p{color:rgba(255,255,255,.55)}
+
+  /* ---------- LIVELIER REVEALS ---------- */
+  .reveal{transform:translateY(44px) scale(.985);filter:blur(5px);transition:opacity 1.2s var(--ease),transform 1.3s var(--ease),filter 1.1s var(--ease)}
+  .reveal.in{transform:none;filter:none}
+
+  /* scroll-linked drift for photos (modern browsers only) */
+  @supports (animation-timeline: view()){
+    .course img{animation:imgDrift linear both;animation-timeline:view();animation-range:cover}
+    @keyframes imgDrift{from{transform:scale(1.14) translateY(-5%)}to{transform:scale(1.14) translateY(5%)}}
+    .flow-ribbon{animation:ribbonTilt linear both;animation-timeline:view();animation-range:cover}
+    @keyframes ribbonTilt{from{transform:rotate(-2.6deg)}to{transform:rotate(-.6deg)}}
+  }
+
+  :focus-visible{outline-color:var(--butter)}
+  :is(#praxis,.gift,#wege,.gifts,.coming,.light-sec,.only-points) :focus-visible{outline-color:var(--violet)}
+
+  @media(max-width:640px){
+    .flow-ribbon{margin-block:-1.2rem;padding:.7rem 0}
+    .hero::after{font-size:120vw;left:-20vw;top:8vh}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *::before,*::after{animation:none!important;transition:none!important}
+    .flow-ribbon .track{animation:none!important}
+    .reveal{filter:none}
+  }
+</style>
+
+<style id="legal-readable">
+  /* 2026-12-01: legal pages on cream so the text stays readable with the violet-flow palette */
+  html,body{background:#FFFDE8!important}
+  body{color:#26235E!important}
+  main{background:linear-gradient(180deg,#FFFEF6 0%,#FFFDE8 100%)}
+  main h1,main h2,main h3,main p,main li,main address,main td,main th,main strong{color:#26235E!important}
+  main .muted{color:#4B4787!important}
+  main .eyebrow{color:#5752B5!important}
+  main a{color:#4A45A6!important;text-decoration-color:rgba(74,69,166,.45)}
+  main a:hover{color:#2E2A78!important}
+  main h2{border-top-color:rgba(87,82,181,.2)!important}
+  main hr{border-color:rgba(87,82,181,.2)}
+  main .note{background:#FFFABA!important;color:#4B4787!important;border:1px solid rgba(87,82,181,.25)!important;border-left:3px solid #5752B5!important}
+  header.bar{background:rgba(126,121,214,.97)!important;border-bottom:1px solid rgba(255,255,255,.28)!important}
+  header.bar .brand,header.bar .back{color:#fff!important}
+  header.bar .lang a{color:rgba(255,255,255,.75)!important}
+  header.bar .lang a.is-current,header.bar .lang a:hover{color:#FFFABA!important}
+  header.bar .lang .sep{color:rgba(255,255,255,.5)!important}
+  footer{background:#4A45A6!important;color:rgba(255,255,255,.75)!important;border-top:0!important}
+  footer a{color:rgba(255,255,255,.9)!important}
+  :focus-visible{outline-color:#5752B5!important}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Startseite">
+      <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/></svg>
+      <span>Golden Chi mit Lisa Lee</span>
+    </a>
+    <div class="bar-right">
+      <span class="lang"><a href="impressum.html" class="is-current">DE</a><span class="sep">|</span><a href="impressum-en.html">EN</a></span>
+      <a class="back" href="index.html">&larr; Zur Startseite</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    
+    <p class="eyebrow">Rechtliches</p>
+    <h1>Allgemeine Geschäftsbedingungen</h1>
+    <p class="muted">Stand: Dezember 2026. Diese AGB gelten für Verträge, die du direkt mit Lisa Nguyen Manh (Golden Chi mit Lisa Lee) schließt.</p>
+
+    <div class="note">Entwurf: Dieser Text ist eine sorgfältig erstellte Grundlage, ersetzt aber keine Rechtsberatung. Bitte vor der Veröffentlichung fachkundig prüfen lassen.</div>
+
+    <h2 style="border-top:none;padding-top:0">1. Geltungsbereich und Anbieterin</h2>
+    <p class="muted">Anbieterin ist Lisa Nguyen Manh, Bahnhofstraße 15, 04565 Regis-Breitingen, E-Mail <a href="mailto:goldenchibylisalee@gmail.com">goldenchibylisalee@gmail.com</a> (siehe <a href="impressum.html">Impressum</a>). Diese AGB gelten für Einzelsessions (Kennenlerngespräch, Online-Session, Daoistische Körperarbeit), das Programm DAO BODYWORK, eigene Veranstaltungen, Firmen- und Teamangebote sowie für den Verkauf von Gutscheinen. Für Gutscheine gelten zusätzlich die <a href="gutschein-bedingungen.html">Gutschein-Bedingungen</a>.</p>
+    <p class="muted">Gruppenkurse im Yoga Palais Erfurt und im Ekatra Erfurt werden über die jeweiligen Studios gebucht; dafür gelten die Bedingungen des Studios. Für das Silent Retreat gelten die Bedingungen der jeweiligen Anmeldung und Veranstalterin, wie sie bei der Anmeldung mitgeteilt werden.</p>
+
+    <h2>2. Vertragsschluss</h2>
+    <p class="muted">Die Darstellung der Angebote auf dieser Website ist eine Einladung zur Anfrage und noch kein verbindliches Angebot. Ein Vertrag kommt zustande, wenn ich deine Buchung oder Anfrage per E-Mail, Nachricht oder über das Buchungssystem bestätige. Bei Firmenangeboten kommt der Vertrag mit der Annahme meines schriftlichen Angebots zustande. Die Vertragssprache ist Deutsch.</p>
+
+    <h2>3. Leistungen</h2>
+    <p class="muted">Ich schulde die vereinbarte Begleitung (Unterricht, Praxis, Körperarbeit), nicht einen bestimmten Erfolg. Inhalt, Dauer, Ort und Termine ergeben sich aus der Beschreibung des Angebots und der Terminvereinbarung. Ich darf Termine aus wichtigem Grund (zum Beispiel Krankheit oder höhere Gewalt) verlegen. Ist ein Ersatztermin für dich nicht zumutbar, erstatte ich bereits bezahlte Beträge für die ausgefallene Leistung.</p>
+
+    <h2>4. Preise und Zahlung</h2>
+    <p class="muted">Es gelten die zum Zeitpunkt der Buchung genannten Preise in Euro. Es sind Endpreise: Als Kleinunternehmerin nach § 19 UStG weise ich keine Umsatzsteuer aus. Die Zahlung erfolgt nach Rechnungsstellung per Überweisung oder über die vereinbarte Zahlungsart (zum Beispiel PayPal, bei Gutscheinen über PayPal). Rechnungen sind innerhalb von 14 Tagen ohne Abzug zu zahlen, sofern nichts anderes vereinbart ist. Bei einer vereinbarten Ratenzahlung (zum Beispiel drei Raten bei DAO BODYWORK) ist jede Rate zum vereinbarten Termin fällig; das Programm bleibt bis zur vollständigen Zahlung ein einheitlicher Vertrag.</p>
+
+    <h2>5. Terminabsage und Verschiebung</h2>
+    <p class="muted"><strong>Einzelsessions und DAO BODYWORK:</strong> Du kannst einen Termin bis 24 Stunden vor Beginn kostenfrei absagen oder verschieben. Bei späterer Absage oder Nichterscheinen kann ich das vereinbarte Honorar berechnen, wenn ich den Termin nicht anderweitig vergeben kann. Du darfst nachweisen, dass mir kein oder ein geringerer Schaden entstanden ist. Bei Krankheit zeige ich mich kulant. Bei Programmen mit festem Wochenrhythmus bespreche ich Ersatztermine mit dir; ein Anspruch auf Nachholung besteht für Termine, die du nicht rechtzeitig abgesagt hast, nicht.</p>
+    <p class="muted"><strong>Firmen- und Teamangebote:</strong> Bis 14 Tage vor dem Termin ist die Absage kostenfrei. Danach berechne ich bis 7 Tage vor dem Termin 50 % und danach 100 % des vereinbarten Preises, jeweils abzüglich ersparter Aufwendungen. Findet eine Outdoor-Einheit wegen Wetters nicht statt, weiche ich nach Absprache auf einen Innenraum oder einen Ersatztermin aus.</p>
+    <p class="muted"><strong>Eigene Veranstaltungen:</strong> Gelten für die Veranstaltung abweichende Hinweise bei der Anmeldung (zum Beispiel über Eversports), gehen diese vor.</p>
+
+    <h2 id="widerruf">6. Widerrufsrecht für Verbraucher</h2>
+    <p class="muted">Wenn du Verbraucherin oder Verbraucher bist und den Vertrag online, per E-Mail oder auf anderem Fernweg abschließt, hast du ein Widerrufsrecht von vierzehn Tagen ohne Angabe von Gründen. Die Frist beginnt mit dem Tag des Vertragsschlusses. Um dein Recht auszuüben, teile mir mit einer eindeutigen Erklärung (zum Beispiel per E-Mail an <a href="mailto:goldenchibylisalee@gmail.com">goldenchibylisalee@gmail.com</a>) mit, dass du den Vertrag widerrufst. Zur Wahrung der Frist genügt die rechtzeitige Absendung.</p>
+    <p class="muted">Im Fall des Widerrufs erstatte ich alle erhaltenen Zahlungen unverzüglich, spätestens binnen vierzehn Tagen nach Eingang deiner Erklärung, mit demselben Zahlungsmittel. Hast du verlangt, dass die Leistung schon vor Ablauf der Widerrufsfrist beginnt, zahlst du für die bis dahin erbrachten Leistungen einen anteiligen Betrag.</p>
+    <p class="muted">Das Widerrufsrecht erlischt bei einer Dienstleistung vorzeitig, wenn ich die Leistung vollständig erbracht habe und erst begonnen habe, nachdem du ausdrücklich zugestimmt und bestätigt hast, dass du dein Widerrufsrecht mit vollständiger Vertragserfüllung verlierst. Es besteht nicht bei Verträgen über Freizeitbetätigungen, wenn der Vertrag für die Leistung einen bestimmten Termin vorsieht (zum Beispiel ein fest terminiertes Event oder eine Gruppeneinheit). Für Firmen und andere Unternehmer gilt kein Widerrufsrecht.</p>
+
+    <h2>7. Gesundheitshinweis und Eigenverantwortung</h2>
+    <p class="muted">Tai Chi, Chi Gong und Daoistische Körperarbeit dienen der Entspannung, Bewegung und Praxis. Sie ersetzen keine ärztliche, psychotherapeutische oder heilkundliche Behandlung, und ich gebe kein Heilversprechen. Bitte teile mir vorab mit, wenn du gesundheitliche Einschränkungen oder eine Schwangerschaft hast, und kläre bei Beschwerden die Teilnahme mit deiner Ärztin oder deinem Arzt. Du übst eigenverantwortlich und im Rahmen deiner Möglichkeiten; bitte höre auf deinen Körper und brich eine Übung ab, wenn sie nicht guttut. Bei Online-Sessions sorgst du selbst für einen sicheren Übungsort und eine stabile Internetverbindung.</p>
+
+    <h2>8. Haftung</h2>
+    <p class="muted">Ich hafte unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit sowie nach dem Produkthaftungsgesetz. Bei leicht fahrlässiger Verletzung einer wesentlichen Vertragspflicht (einer Pflicht, auf deren Erfüllung du regelmäßig vertrauen darfst) ist die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt. Im Übrigen ist die Haftung bei leichter Fahrlässigkeit ausgeschlossen. Das gilt auch für meine Erfüllungsgehilfen.</p>
+
+    <h2>9. Urheberrechte und Aufnahmen</h2>
+    <p class="muted">Unterlagen, Videos und Übungsaufzeichnungen, die du im Rahmen eines Angebots erhältst, sind nur für deinen persönlichen Gebrauch bestimmt. Eine Weitergabe, Veröffentlichung oder Aufzeichnung von Sessions ist ohne meine schriftliche Zustimmung nicht erlaubt.</p>
+
+    <h2>10. Datenschutz</h2>
+    <p class="muted">Wie ich deine Daten verarbeite, steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+    <h2>11. Streitbeilegung</h2>
+    <p class="muted">Die EU-Kommission stellte früher eine Plattform zur Online-Streitbeilegung bereit; sie wurde eingestellt. Ich bin nicht bereit und nicht verpflichtet, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. Sprich mich bei Problemen gern direkt an.</p>
+
+    <h2>12. Schlussbestimmungen</h2>
+    <p class="muted">Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts. Bei Verbraucherinnen und Verbrauchern gilt diese Rechtswahl nur, soweit dadurch nicht zwingende Bestimmungen des Staates entzogen werden, in dem du deinen gewöhnlichen Aufenthalt hast. Ist die Vertragspartnerin Kauffrau oder Unternehmerin, ist Gerichtsstand der Sitz der Anbieterin, soweit gesetzlich zulässig. Sollte eine Bestimmung unwirksam sein, bleibt der Rest der AGB wirksam.</p>
+
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> Golden Chi mit Lisa Lee</span>
+    <span><a href="index.html">Startseite</a> · <a href="gutschein-bedingungen.html">Gutschein-Bedingungen</a> · <a href="datenschutz.html">Datenschutz</a></span>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

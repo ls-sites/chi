@@ -1386,6 +1386,20 @@
   @media(prefers-reduced-motion:reduce){.mnav.open{animation:none}}
 
 </style>
+<style id="brevo-forms">
+  .bf-msg{display:none;font-size:.95rem;line-height:1.55;margin:.4rem 0 0;padding:.9rem 1.1rem;border-radius:14px}
+  .bf-msg.show{display:block}
+  .bf-msg.ok{background:rgba(94,58,190,.1);color:#2b1a63;border:1px solid rgba(94,58,190,.35)}
+  .bf-msg.err{background:#fff1f1;color:#7a1f1f;border:1px solid #e3a3a3}
+  .card-online .bf-form{display:flex;flex-direction:column;gap:.6rem;margin-top:.4rem}
+  .card-online .bf-form label{font-size:.7rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+  .card-online .bf-form input[type=email]{font:inherit;font-size:1rem;color:#1b0c3a;background:#fff;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:.9rem 1.3rem;outline:none}
+  .card-online .bf-form input[type=email]:focus{box-shadow:0 0 0 4px rgba(255,255,255,.28)}
+  .card-online .bf-form .btn{justify-content:center}
+  .card-online .bf-note{font-size:.8rem;line-height:1.5;color:rgba(255,255,255,.82);margin:.2rem 0 0}
+  .card-online .bf-note a{color:#fff;text-decoration:underline}
+  .card-online .bf-msg.ok{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+</style>
 </head>
 <body>
 <script>document.documentElement.className += ' js';</script>
@@ -1678,7 +1692,7 @@
               <span class="g-reg"><s>139&nbsp;€</s></span>
               <span class="g-reg-only">139&nbsp;€</span>
             </div>
-            <a class="btn btn-ghost" href="mailto:goldenchibylisalee@gmail.com?subject=Gutschein%3A%20Zeit%20nur%20f%C3%BCr%20dich&amp;body=Hallo%20Lisa%2C%0A%0Aich%20m%C3%B6chte%20gern%20diesen%20Gutschein%20bestellen%3A%20Zeit%20nur%20f%C3%BCr%20dich%0A%0AF%C3%BCr%20%28Name%20der%20beschenkten%20Person%29%3A%0AWunschtext%20%28optional%29%3A%0A%0AViele%20Gr%C3%BC%C3%9Fe%0A">Gutschein anfragen <span class="arrow">&rarr;</span></a>
+            <a data-voucher="zeit" class="btn btn-ghost" href="mailto:goldenchibylisalee@gmail.com?subject=Gutschein%3A%20Zeit%20nur%20f%C3%BCr%20dich&amp;body=Hallo%20Lisa%2C%0A%0Aich%20m%C3%B6chte%20gern%20diesen%20Gutschein%20bestellen%3A%20Zeit%20nur%20f%C3%BCr%20dich%0A%0AF%C3%BCr%20%28Name%20der%20beschenkten%20Person%29%3A%0AWunschtext%20%28optional%29%3A%0A%0AViele%20Gr%C3%BC%C3%9Fe%0A">Gutschein anfragen <span class="arrow">&rarr;</span></a>
           </article>
           <article class="g-card featured reveal reveal-d1">
             <span class="g-flag">Beliebt</span><span class="g-tag">3 Einzelsessions</span>
@@ -1689,14 +1703,14 @@
               <span class="g-reg"><s>389&nbsp;€</s></span>
               <span class="g-reg-only">389&nbsp;€</span>
             </div>
-            <a class="btn btn-light shine" href="mailto:goldenchibylisalee@gmail.com?subject=Gutschein%3A%20Tiefe%20Ruhe&amp;body=Hallo%20Lisa%2C%0A%0Aich%20m%C3%B6chte%20gern%20diesen%20Gutschein%20bestellen%3A%20Tiefe%20Ruhe%0A%0AF%C3%BCr%20%28Name%20der%20beschenkten%20Person%29%3A%0AWunschtext%20%28optional%29%3A%0A%0AViele%20Gr%C3%BC%C3%9Fe%0A">Gutschein anfragen <span class="arrow">&rarr;</span></a>
+            <a data-voucher="ruhe" class="btn btn-light shine" href="mailto:goldenchibylisalee@gmail.com?subject=Gutschein%3A%20Tiefe%20Ruhe&amp;body=Hallo%20Lisa%2C%0A%0Aich%20m%C3%B6chte%20gern%20diesen%20Gutschein%20bestellen%3A%20Tiefe%20Ruhe%0A%0AF%C3%BCr%20%28Name%20der%20beschenkten%20Person%29%3A%0AWunschtext%20%28optional%29%3A%0A%0AViele%20Gr%C3%BC%C3%9Fe%0A">Gutschein anfragen <span class="arrow">&rarr;</span></a>
           </article>
           <article class="g-card reveal reveal-d2">
             <span class="g-tag">Betrag nach Wahl</span>
             <h3>Wertgutschein</h3>
             <p>Du bestimmst den Betrag. Einlösbar für Einzelsessions vor Ort und online.</p>
             <div class="g-price"><span class="g-free">Betrag frei wählbar</span></div>
-            <a class="btn btn-ghost" href="mailto:goldenchibylisalee@gmail.com?subject=Gutschein%3A%20Wertgutschein&amp;body=Hallo%20Lisa%2C%0A%0Aich%20m%C3%B6chte%20gern%20diesen%20Gutschein%20bestellen%3A%20Wertgutschein%0ABetrag%3A%20%0A%0AF%C3%BCr%20%28Name%20der%20beschenkten%20Person%29%3A%0AWunschtext%20%28optional%29%3A%0A%0AViele%20Gr%C3%BC%C3%9Fe%0A">Gutschein anfragen <span class="arrow">&rarr;</span></a>
+            <a data-voucher="wert" class="btn btn-ghost" href="mailto:goldenchibylisalee@gmail.com?subject=Gutschein%3A%20Wertgutschein&amp;body=Hallo%20Lisa%2C%0A%0Aich%20m%C3%B6chte%20gern%20diesen%20Gutschein%20bestellen%3A%20Wertgutschein%0ABetrag%3A%20%0A%0AF%C3%BCr%20%28Name%20der%20beschenkten%20Person%29%3A%0AWunschtext%20%28optional%29%3A%0A%0AViele%20Gr%C3%BC%C3%9Fe%0A">Gutschein anfragen <span class="arrow">&rarr;</span></a>
           </article>
       </div>
       <div class="g-steps reveal">
@@ -1707,7 +1721,7 @@
             <li><span>3</span>Du bekommst den Gutschein als PDF zum Ausdrucken oder Weiterleiten</li>
         </ol>
       </div>
-      <p class="g-note reveal"><span class="eb-only">Die Early-Bird-Preise gelten für Bestellungen bis einschließlich 10. Dezember 2026. Die Gutscheine stellt Lisa persönlich aus.</span><span class="eb-after">Die Gutscheine stellt Lisa persönlich aus.</span></p>
+      <p class="g-note reveal"><span class="eb-only">Die Early-Bird-Preise gelten für Bestellungen bis einschließlich 10. Dezember 2026. Die Gutscheine stellt Lisa persönlich aus.</span><span class="eb-after">Die Gutscheine stellt Lisa persönlich aus.</span> <span class="g-terms"><a href="gutschein-bedingungen.html" style="color:inherit;text-decoration:underline">Gutscheinbedingungen und Widerrufsrecht</a></span></p>
     </div>
   </section>
 
@@ -1768,7 +1782,7 @@
     </div>
   </section>
 
-  <!-- FREE VIDEO: email signup via FormSubmit. The first submission sends an activation email to goldenchibylisalee@gmail.com. -->
+  <!-- FREE VIDEO: Brevo double opt-in form. The confirmation email and the video email are sent by Brevo. -->
   <section id="video" class="gift wave-b">
     <span class="glow-orb" aria-hidden="true"></span>
     <div class="wrap">
@@ -1778,16 +1792,15 @@
           <h2>Lebensenergie kultivieren, <em>ruhig und gelassen bleiben.</em></h2>
           <p class="sec-intro">Ein kostenfreies Video zur Kultivierung von mehr Lebensenergie, bei gleichzeitiger Ruhe und Gelassenheit. Trag deine E-Mail-Adresse ein, und du bekommst den Link direkt in dein Postfach.</p>
         </div>
-        <form class="gift-card reveal reveal-d1" action="https://formsubmit.co/goldenchibylisalee@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="Neue Anmeldung: Kostenfreies Video (DE)">
-          <input type="hidden" name="_next" value="https://ls-sites.github.io/chi/danke.html">
-          <input type="hidden" name="_autoresponse" value="Danke für dein Interesse! Hier ist der Link zu deinem kostenfreien Video: https://www.youtube.com/watch?v=YSoMtrfZwlo   Viel Freude beim Üben. Herzlich, Lisa">
-          <input type="hidden" name="_template" value="table">
-          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <form class="gift-card reveal reveal-d1" data-brevo action="https://66c00a20.sibforms.com/serve/MUIFAEr3B6ms8TkjwnavKpmfGiLFrzl3O8fQyF9FyP3WWte6V7Ac4WjtAz2qsBw4KCvk3kp7gJWV5eD9sdIXSflH7DDC3-c6vdYKoDJMNp0g4EHwLXYSbwdRuND6ud7CQRq2rJMhLD0ciuWLN-n3NNyw5bWhfYL3cpq2_jsc0Rb2uxnRmNb_o211FZV5lezDTHBksx5ZRL4Lj38tkg==" method="POST" data-ok="Fast geschafft: Bitte bestätige deine Anmeldung über den Link in der E-Mail, die ich dir gerade geschickt habe. Schau auch im Spam-Ordner nach." data-err="Das hat leider nicht geklappt. Bitte versuche es noch einmal oder schreib mir direkt.">
+          <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="locale" value="de">
+          <input type="hidden" name="html_type" value="simple">
           <div class="gift-thumb" aria-hidden="true"></div>
           <label for="gift-email">E-Mail-Adresse</label>
-          <input id="gift-email" type="email" name="email" required placeholder="deine@email.de" autocomplete="email">
+          <input id="gift-email" type="email" name="EMAIL" required placeholder="deine@email.de" autocomplete="email">
           <button class="btn btn-primary shine" type="submit">Video erhalten <span class="arrow">&rarr;</span></button>
+          <p class="bf-msg" role="status" aria-live="polite"></p>
           <p class="gift-note">Du bekommst den Link per E-Mail. Hinweise zum Formular findest du in der <a href="datenschutz.html#video">Datenschutzerklärung</a>.</p>
         </form>
       </div>
@@ -1882,7 +1895,16 @@
             <h2>Ein neues Kursangebot ist in Vorbereitung.</h2>
             <p>Ein neues Format für Tai Chi und Chi Gong entsteht gerade. Wie es genau aussehen wird, steht noch nicht fest. Trag dich auf die Warteliste ein, dann bekommst du eine E-Mail, sobald es Neuigkeiten gibt.</p>
           </div>
-          <a class="btn btn-light" href="mailto:goldenchibylisalee@gmail.com?subject=Warteliste%20Kurs">Auf die Warteliste <span class="arrow">&rarr;</span></a>
+          <form class="bf-form" action="https://66c00a20.sibforms.com/serve/MUIFAEiEa-iynulo0mRW2EuOOTsIrltNRZTDJMmBKp2JhCtbZAgCduG1OMk_e3vFQfgQr9KwUu6REYOhAFNp2Vo06tzzKEzD_7demjJy-p4xq7-czzi4SvtCYyodrK6UtfK1BzXYxA8UiTAKBGHkEKgDaOkHcWqlAYtvYj4Yw1qqUJAp8NTS7JNQKAQCjKczdSRwXxx90BidgeN6GQ==" method="POST" data-ok="Fast geschafft: Bitte bestätige deine Anmeldung über den Link in der E-Mail, die ich dir gerade geschickt habe. Schau auch im Spam-Ordner nach." data-err="Das hat leider nicht geklappt. Bitte versuche es noch einmal oder schreib mir direkt.">
+            <input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="locale" value="de">
+          <input type="hidden" name="html_type" value="simple">
+            <label for="wait-email">E-Mail-Adresse</label>
+            <input id="wait-email" type="email" name="EMAIL" required placeholder="deine@email.de" autocomplete="email">
+            <button class="btn btn-light" type="submit">Auf die Warteliste <span class="arrow">&rarr;</span></button>
+            <p class="bf-msg" role="status" aria-live="polite"></p>
+            <p class="bf-note">Du bekommst zuerst eine E-Mail zur Bestätigung. Mehr dazu in der <a href="datenschutz.html#video">Datenschutzerklärung</a>.</p>
+          </form>
         </div>
         <div class="card-dark card-retreat reveal reveal-d1" id="retreats">
           <video class="bg-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
@@ -1995,6 +2017,8 @@
         <a href="firmen.html">Für Firmen</a>
         <a href="mailto:goldenchibylisalee@gmail.com">Email</a>
         <a href="impressum.html">Impressum</a>
+        <a href="agb.html">AGB</a>
+        <a href="gutschein-bedingungen.html">Gutschein-Bedingungen</a>
         <a href="datenschutz.html">Datenschutz</a>
       </div>
     </div>
@@ -2076,5 +2100,23 @@
     show(0); start();
   });
 </script>
+<script>
+  // Brevo sign-up forms: send in the background, show a confirmation on the page (plain form post works as fallback)
+  document.querySelectorAll('form.bf-form,form.gift-card[data-brevo]').forEach(function(f){
+    f.addEventListener('submit', function(e){
+      if(!window.fetch || !window.FormData){ return; }
+      e.preventDefault();
+      var msg = f.querySelector('.bf-msg'), btn = f.querySelector('button[type=submit]');
+      msg.className = 'bf-msg'; btn.disabled = true;
+      var body = new URLSearchParams(new FormData(f));
+      fetch(f.action, {method:'POST', mode:'no-cors', body: body})
+        .then(function(){ msg.textContent = f.dataset.ok; msg.className = 'bf-msg ok show'; f.querySelectorAll('input[type=email]').forEach(function(i){i.value='';}); })
+        .catch(function(){ msg.textContent = f.dataset.err; msg.className = 'bf-msg err show'; })
+        .then(function(){ btn.disabled = false; });
+    });
+  });
+</script>
+<script src="voucher-config.js?v=1796163405"></script>
+<script src="voucher.js?v=1796163405"></script>
 </body>
 </html>
