@@ -1326,6 +1326,12 @@
   .stimmen.as-b .s-prev:hover,.stimmen.as-b .s-next:hover{background:var(--violet);color:#fff;border-color:var(--violet)}
   .stimmen.as-b .dot{background:rgba(87,82,181,.25)}
   .stimmen.as-b .dot.is-active{background:var(--violet);box-shadow:none}
+  /* Google review prompt under the voices slider */
+  .stimmen .review-cta{display:flex;flex-direction:column;align-items:center;gap:1.1rem;margin-top:2.4rem;text-align:center}
+  .stimmen .review-cta p{margin:0;max-width:34ch;font-family:"Spectral",serif;font-style:italic;font-size:clamp(1.05rem,1.5vw,1.2rem);line-height:1.5;color:var(--violet-ink);text-wrap:balance}
+  .stimmen .review-cta .btn{background:linear-gradient(120deg,#5752B5 0%,#7E79D6 45%,#5752B5 90%);background-size:220% 100%;background-clip:padding-box;border:1px solid #4A45A6;color:#FFFEF2;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 26px -12px rgba(64,60,156,.65);animation:violetFlow 6s ease-in-out infinite alternate;padding:.85rem 1.4rem;font-size:.76rem}
+  .stimmen .review-cta .btn:hover{background:linear-gradient(120deg,#6A65C9 0%,#8E89E6 50%,#6A65C9 100%);color:#fff;transform:translateY(-2px)}
+  @media(max-width:420px){.stimmen .review-cta .btn{white-space:normal;justify-content:center;text-align:center}}
   /* waitlist / retreats on violet */
   .coming.as-v .card-dark{box-shadow:0 0 0 1px rgba(255,250,186,.55),0 40px 80px -46px rgba(30,26,90,.9)}
   /* questions on butter */
@@ -1860,6 +1866,10 @@
           </div>
           <button class="s-next" type="button" aria-label="Nächste Stimme">&rarr;</button>
         </div>
+      </div>
+      <div class="review-cta">
+        <p>Warst du bei mir? Ich freue mich über ein paar Worte von dir.</p>
+        <a class="btn" href="https://maps.app.goo.gl/EC7onfwPZCHot9F66" target="_blank" rel="noopener" aria-label="Bewertung auf Google schreiben (öffnet in einem neuen Tab)">Bewertung auf Google schreiben <span class="arrow">&rarr;</span></a>
       </div>
     </div>
   </section>
